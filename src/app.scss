@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+@import '~/assets/fonts/fonts.scss';
+
+@theme {
+	// Colors
+	--color-primary: #3d9970;
+	--color-secondary: #0074d9;
+	--color-tertiary: #111111;
+	--color-background: #f4f4f4;
+
+	// Fonts
+	--font-lato-black: 'Lato-Black', sans-serif;
+	--font-lato-bold: 'Lato-Bold', sans-serif;
+	--font-lato-regular: 'Lato-Regular', sans-serif;
+	--font-lato-light: 'Lato-Light', sans-serif;
+	--font-lato-thin: 'Lato-Thin', sans-serif;
+	--font-lato-medium: 'Lato-Medium', sans-serif;
+	--font-lato-semibold: 'Lato-Semibold', sans-serif;
+	--font-lato-extralight: 'Lato-Extralight', sans-serif;
+	--font-lato-extrabold: 'Lato-Extrabold', sans-serif;
+}

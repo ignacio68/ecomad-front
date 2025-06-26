@@ -1,0 +1,13 @@
+{
+	"app.name": "EcoMAD",
+	"ios.info.plist": {
+		"NSLocationWhenInUseUsageDescription": "EcoMAD requiere acceso a la ubicación para mostrar los puntos de reciclaje"
+	},
+	"location-permissions-modal": {
+		"title": "Permisos de ubicación",
+		"message": "EcoMAD requiere acceso a la ubicación para mostrar los puntos de reciclaje",
+		"ok-button": "Permitir",
+		"cancel-button": "Cancelar"
+	},
+	"test": "Funciona"
+}
